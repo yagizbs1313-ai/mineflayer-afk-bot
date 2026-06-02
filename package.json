@@ -7,8 +7,6 @@
 "start": "node index.js"
 },
 "dependencies": {
-"mineflayer": "github:PrismarineJS/mineflayer#master",
-"minecraft-protocol": "github:PrismarineJS/node-minecraft-protocol",
-"minecraft-data": "github:PrismarineJS/minecraft-data"
+"mineflayer": "github:yagizbs1313-ai/mineflayer"
 }
 }
