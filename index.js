@@ -1,15 +1,14 @@
 const mineflayer = require('mineflayer')
 
 const bot = mineflayer.createBot({
-host: 'SUNUCU_IP',
+host: 'kunsev383.mcsh.io',
 port: 25565,
 username: 'AFKBot',
-auth: 'offline',
-version: '1.21.8'
+auth: 'offline'
 })
 
 bot.on('spawn', () => {
-console.log('Bot giriş yaptı')
+console.log('Bot sunucuya giriş yaptı')
 
 ```
 setInterval(() => {
@@ -18,6 +17,7 @@ setInterval(() => {
     setTimeout(() => {
         bot.setControlState('jump', false)
     }, 500)
+
 }, 30000)
 ```
 
